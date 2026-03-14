@@ -5,7 +5,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const API_KEY = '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';
+const API_KEY = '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';
 
 app.get('/', (req, res) => {
   res.json({ status: 'CampusHub AI Backend Running!' });
